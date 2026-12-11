@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/doo/scanbot-barcode-scanner-sdk-ios-spm",
       "state" : {
-        "revision" : "afb35ac3694c7f6c8587a3aeb8b5b398443e514f",
-        "version" : "10.0.0"
+        "revision" : "daaccec9ae2c3f7f604601d11ddd4dbc874f9384",
+        "version" : "11.0.0-RC9"
       }
     }
   ],
